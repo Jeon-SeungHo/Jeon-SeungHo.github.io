@@ -1,0 +1,30 @@
+# ─────────────────────────────────────────────
+# 사이트 기본 정보 (여기 글자만 바꾸면 사이트 전체에 반영됩니다)
+# ─────────────────────────────────────────────
+title: Seungho Jeon
+author: Seungho Jeon
+description: >-
+  Notes from building small self-driving systems:
+  perception, edge devices, ROS 2 and simulation.
+url: "https://jeon-seungho.github.io"
+baseurl: ""
+lang: en
+timezone: Asia/Seoul
+github_username: Jeon-SeungHo
+
+# 글 주소 모양: /2026/12/04/글-제목/
+permalink: /:year/:month/:day/:title/
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  syntax_highlighter: rouge
+
+# GitHub Pages가 기본 지원하는 플러그인만 사용
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+exclude:
+  - README.md

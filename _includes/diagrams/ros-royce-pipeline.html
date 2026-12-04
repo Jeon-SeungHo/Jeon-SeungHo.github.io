@@ -1,0 +1,18 @@
+<figure class="diagram">
+<div class="diagram-scroll">
+<svg viewBox="0 64 760 260" role="img" aria-label="Lanes steer the car. Objects set its speed."><defs><marker id="rr-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path class="d-head" d="M0 0L10 5L0 10z"/></marker></defs>
+<text class="d-label" x="144" y="82">STEERING</text><text class="d-label" x="144" y="210">SPEED</text>
+<path class="d-edge" d="M120 136H142" marker-end="url(#rr-arrow)"/><path class="d-edge" d="M120 264H142" marker-end="url(#rr-arrow)"/><path class="d-edge" d="M274 136H296" marker-end="url(#rr-arrow)"/><path class="d-edge" d="M428 136H450" marker-end="url(#rr-arrow)"/><path class="d-edge" d="M582 136H604" marker-end="url(#rr-arrow)"/><path class="d-edge" d="M274 264H296" marker-end="url(#rr-arrow)"/><path class="d-edge" d="M428 264H450" marker-end="url(#rr-arrow)"/><path class="d-edge" d="M582 264H604" marker-end="url(#rr-arrow)"/><path class="d-edge" d="M363 180V218" marker-end="url(#rr-arrow)"/>
+<text class="d-note" x="372" y="204">danger zone</text>
+<rect class="d-box" x="24" y="92" width="96" height="216" rx="10"/><text class="d-name" x="72" y="184">Frame</text><text class="d-body" x="72" y="204">recorded</text><text class="d-body" x="72" y="220">driving</text><text class="d-body" x="72" y="236">video</text>
+<rect class="d-box" x="144" y="92" width="130" height="88" rx="10"/><text class="d-name" x="209" y="118">Lane model</text><text class="d-body" x="209" y="136">DeepLabV3+</text><text class="d-body" x="209" y="152">lane mask</text>
+<rect class="d-box" x="298" y="92" width="130" height="88" rx="10"/><text class="d-name" x="363" y="118">Lane edges</text><text class="d-body" x="363" y="136">nearest left</text><text class="d-body" x="363" y="152">and right line</text>
+<rect class="d-box" x="452" y="92" width="130" height="88" rx="10"/><text class="d-name" x="517" y="118">Steer step</text><text class="d-body" x="517" y="136">angle, smoothed,</text><text class="d-body" x="517" y="152">then one of five</text><text class="d-body" x="517" y="168">L2 L1 S0 R1 R2</text>
+<rect class="d-box out" x="606" y="92" width="130" height="88" rx="10"/><text class="d-name" x="671" y="118">Servo</text><text class="d-body" x="671" y="136">timed pulses</text><text class="d-body" x="671" y="152">8 tuned values</text>
+<rect class="d-box" x="144" y="220" width="130" height="88" rx="10"/><text class="d-name" x="209" y="246">Detector</text><text class="d-body" x="209" y="264">YOLO26</text><text class="d-body" x="209" y="280">12 classes</text>
+<rect class="d-box" x="298" y="220" width="130" height="88" rx="10"/><text class="d-name" x="363" y="246">Distance</text><text class="d-body" x="363" y="264">in-lane objects</text><text class="d-body" x="363" y="280">tracked (Kalman)</text><text class="d-body" x="363" y="296">IPM geometry</text>
+<rect class="d-box" x="452" y="220" width="130" height="88" rx="10"/><text class="d-name" x="517" y="246">Rules</text><text class="d-body" x="517" y="264">STOP SLOW DRIVE</text><text class="d-body" x="517" y="280">by distance and</text><text class="d-body" x="517" y="296">light color</text>
+<rect class="d-box out" x="606" y="220" width="130" height="88" rx="10"/><text class="d-name" x="671" y="246">DC motor</text><text class="d-body" x="671" y="264">PWM duty</text><text class="d-body" x="671" y="280">off, 40% or 60%</text></svg>
+</div>
+<figcaption><strong>Lanes steer the car. Objects set its speed.</strong> The final version: one C++ ROS 2 node, one loop, both models as TensorRT engines.</figcaption>
+</figure>

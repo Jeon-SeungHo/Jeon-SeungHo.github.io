@@ -1,1 +1,23 @@
-Hello World
+---
+layout: default
+---
+<section class="hero">
+  <p class="hero-hello">Hi, I’m Seungho 👋</p>
+  <h1>I build small self-driving systems, then write down what broke.</h1>
+  <p class="hero-sub">Perception, edge devices, ROS 2 and simulation. Posts are in English, with a Korean translation under every paragraph.</p>
+</section>
+
+<section class="post-list">
+  <h2 class="section-label">Posts</h2>
+  {% for post in site.posts %}
+  <a class="post-card" href="{{ post.url | relative_url }}">
+    <div class="post-card-meta">
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
+      {% if post.series %}<span class="badge">{{ post.series }} · Part {{ post.series_part }}</span>{% endif %}
+    </div>
+    <h3>{{ post.title }}</h3>
+    <p>{{ post.description | default: post.excerpt | strip_html | truncatewords: 32 }}</p>
+    <span class="read-more">Read post →</span>
+  </a>
+  {% endfor %}
+</section>
