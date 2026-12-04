@@ -1,29 +1,30 @@
 # Jeon-SeungHo.github.io
 
-Seungho Jeon의 기술 블로그입니다. 주소: https://jeon-seungho.github.io
 
-## 새 글 쓰는 법
+<img src="assets/img/profile.jpg" width="180" alt="Seungho Jeon">
 
-1. `_templates/new-post.md`를 복사해서 `_posts` 폴더에 넣습니다.
-2. 파일 이름을 `날짜-영어-제목.md` 형식으로 바꿉니다. 예: `2026-12-10-one-detector-three-datasets.md`
-3. 맨 위 `---` 사이의 title, date, description을 고칩니다.
-   - date가 지금 시각보다 미래면 글이 사이트에 안 보입니다.
-4. 영어 문단을 쓰고, 바로 아래에 `> `로 시작하는 한국어 번역을 씁니다.
-   - `> ` 안에 한글이 있으면 자동으로 번역 상자로 바뀌고, 독자가 숨기기/보기를 할 수 있습니다.
-5. 저장한 다음 PowerShell에서:
 
-```powershell
-cd $HOME\dev\Jeon-SeungHo.github.io
-git pull
-git add --all
-git commit -m "Add post: 제목"
-git push
-```
+Seungho Jeon의 블로그입니다. : https://jeon-seungho.github.io
 
-1~2분 뒤 사이트에 반영됩니다 (최대 10분).
+SeungHo's Blog : https://jeon-seungho.github.io
 
-## 사이트 이름·소개 바꾸기
+안녕하세요 그저 목표를 세우고 계획하기를 좋아하는 완성함에서 나온 짜릿함에 중독 된
 
-- 사이트 제목, 설명: `_config.yml`
-- 첫 화면 인사말: `index.html`
-- 소개 페이지: `about.md`
+전승호라고 합니다. 
+
+편안하게 읽어주세요 피드백 또는 훈수는 언제든지 환영입니다!
+훈수 주소 : jeonseungho523@gmail.com
+
+
+Hello welcome! I'm Seungho Jeon
+
+—a goal-setting, planning enthusiast who's hooked on the rush of checking things off my list.
+
+Sit back and enjoy the read. Feedback and unsolicited advice are always welcome!
+Drop your two cents here: jeonseungho523@gmail.com
+
+
+
+
+
+
