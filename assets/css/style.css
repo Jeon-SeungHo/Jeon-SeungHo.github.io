@@ -179,3 +179,16 @@ pre code { font-size: 14.5px; }
 :root[data-theme="dark"] .highlight .s, :root[data-theme="dark"] .highlight .s1, :root[data-theme="dark"] .highlight .s2 { color: #9fd49f; }
 :root[data-theme="dark"] .highlight .nf, :root[data-theme="dark"] .highlight .nc { color: #8ab8ff; }
 :root[data-theme="dark"] .highlight .m, :root[data-theme="dark"] .highlight .mi { color: #d3a4f0; }
+
+/* "In plain words" notes */
+.post-content details.note { margin: -6px 0 28px; padding: 0; border: 1px dashed color-mix(in srgb, var(--accent) 40%, var(--line)); border-radius: 14px; background: var(--surface); font-size: 16px; line-height: 1.75; }
+.post-content details.note summary { cursor: pointer; padding: 12px 18px; font-weight: 650; color: var(--accent); list-style: none; }
+.post-content details.note summary::-webkit-details-marker { display: none; }
+.post-content details.note summary::before { content: "＋"; display: inline-block; width: 1.4em; font-weight: 700; }
+.post-content details.note[open] summary::before { content: "－"; }
+.post-content details.note[open] summary { border-bottom: 1px dashed var(--line); }
+.post-content details.note p { margin: 12px 18px; }
+.post-content details.note p:last-child { margin-bottom: 16px; }
+.post-content details.note .note-ko { color: var(--muted); font-size: 15px; }
+.post-content details.note .note-ko:first-of-type { padding-top: 12px; border-top: 1px dashed var(--line); }
+.hide-ko .post-content details.note .note-ko { display: none; }
