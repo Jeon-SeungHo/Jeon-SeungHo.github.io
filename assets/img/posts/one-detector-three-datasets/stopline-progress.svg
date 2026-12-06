@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 268" role="img" aria-label="Stop line mAP50 rose from 0.682 to 0.926"><style>
+.bx{fill:#ffffff;stroke:#d9d1c4;stroke-width:1.5}
+.ac{fill:#fbe8dc;stroke:#e3a07c;stroke-width:1.5}
+.nm{fill:#26241f;font:600 15px -apple-system,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif;text-anchor:middle}
+.bd{fill:#6f6a60;font:13px -apple-system,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif;text-anchor:middle}
+.lb{fill:#d95f28;font:600 12.5px -apple-system,"Segoe UI",sans-serif}
+.lbm{fill:#d95f28;font:600 12.5px -apple-system,"Segoe UI",sans-serif;text-anchor:middle}
+.ed{stroke:#8f897e;stroke-width:1.5;fill:none}
+.hd{fill:#8f897e}
+.road{fill:#4a4844}.paint{fill:#f4f1ea}.tight{fill:none;stroke:#e5622a;stroke-width:2}
+.bar{fill:#e6ded2}.barA{fill:#e5622a}.tk{stroke:#e7e1d6;stroke-width:1}
+.val{fill:#26241f;font:600 13px -apple-system,"Segoe UI",sans-serif}
+.ax{fill:#8f897e;font:11.5px -apple-system,"Segoe UI",sans-serif;text-anchor:middle}
+@media (prefers-color-scheme: dark){
+.bx{fill:#211f1c;stroke:#45413a}.ac{fill:#3a2619;stroke:#a4562d}
+.nm{fill:#ece7df}.bd{fill:#a59e92}.lb,.lbm{fill:#ff8a4c}
+.ed{stroke:#8f897e}.hd{fill:#8f897e}.bar{fill:#3a3631}.barA{fill:#ff8a4c}.tk{stroke:#34312c}
+.val{fill:#ece7df}.ax{fill:#8f897e}}
+</style>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="hd" d="M0 0L10 5L0 10z"/></marker></defs><line class="tk" x1="250" y1="16" x2="250" y2="232"/><text class="ax" x="250" y="252">0</text><line class="tk" x1="360.0" y1="16" x2="360.0" y2="232"/><text class="ax" x="360.0" y="252">0.25</text><line class="tk" x1="470.0" y1="16" x2="470.0" y2="232"/><text class="ax" x="470.0" y="252">0.5</text><line class="tk" x1="580.0" y1="16" x2="580.0" y2="232"/><text class="ax" x="580.0" y="252">0.75</text><line class="tk" x1="690.0" y1="16" x2="690.0" y2="232"/><text class="ax" x="690.0" y="252">1</text><text class="bd" x="236" y="47" style="text-anchor:end">YOLO26x, 640 px</text><rect class="bar" x="250" y="28" width="300.1" height="28" rx="6"/><text class="val" x="560.1" y="47">0.682</text><text class="bd" x="236" y="99" style="text-anchor:end">Same model, 960 px</text><rect class="bar" x="250" y="80" width="334.8" height="28" rx="6"/><text class="val" x="594.8" y="99">0.761</text><text class="bd" x="236" y="151" style="text-anchor:end">+ box padding, loss tweaks</text><rect class="bar" x="250" y="132" width="390.3" height="28" rx="6"/><text class="val" x="650.3" y="151">0.887</text><text class="bd" x="236" y="203" style="text-anchor:end">+ 1.5x data, 50 more epochs</text><rect class="barA" x="250" y="184" width="407.4" height="28" rx="6"/><text class="val" x="667.4" y="203">0.926</text></svg>

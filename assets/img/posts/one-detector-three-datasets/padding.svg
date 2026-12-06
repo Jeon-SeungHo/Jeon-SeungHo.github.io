@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 240" role="img" aria-label="A stop line box before and after padding"><style>
+.bx{fill:#ffffff;stroke:#d9d1c4;stroke-width:1.5}
+.ac{fill:#fbe8dc;stroke:#e3a07c;stroke-width:1.5}
+.nm{fill:#26241f;font:600 15px -apple-system,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif;text-anchor:middle}
+.bd{fill:#6f6a60;font:13px -apple-system,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif;text-anchor:middle}
+.lb{fill:#d95f28;font:600 12.5px -apple-system,"Segoe UI",sans-serif}
+.lbm{fill:#d95f28;font:600 12.5px -apple-system,"Segoe UI",sans-serif;text-anchor:middle}
+.ed{stroke:#8f897e;stroke-width:1.5;fill:none}
+.hd{fill:#8f897e}
+.road{fill:#4a4844}.paint{fill:#f4f1ea}.tight{fill:none;stroke:#e5622a;stroke-width:2}
+.bar{fill:#e6ded2}.barA{fill:#e5622a}.tk{stroke:#e7e1d6;stroke-width:1}
+.val{fill:#26241f;font:600 13px -apple-system,"Segoe UI",sans-serif}
+.ax{fill:#8f897e;font:11.5px -apple-system,"Segoe UI",sans-serif;text-anchor:middle}
+@media (prefers-color-scheme: dark){
+.bx{fill:#211f1c;stroke:#45413a}.ac{fill:#3a2619;stroke:#a4562d}
+.nm{fill:#ece7df}.bd{fill:#a59e92}.lb,.lbm{fill:#ff8a4c}
+.ed{stroke:#8f897e}.hd{fill:#8f897e}.bar{fill:#3a3631}.barA{fill:#ff8a4c}.tk{stroke:#34312c}
+.val{fill:#ece7df}.ax{fill:#8f897e}}
+</style>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="hd" d="M0 0L10 5L0 10z"/></marker></defs><rect class="road" x="30" y="20" width="330" height="150" rx="12"/><rect class="paint" x="70" y="104" width="250" height="7"/><rect class="tight" x="68" y="103" width="254" height="9" rx="2"/><text class="nm" x="195" y="200">Before: a box as thin as the line</text><text class="bd" x="195" y="220">a few pixels tall, easy to miss</text><rect class="road" x="400" y="20" width="330" height="150" rx="12"/><rect class="paint" x="440" y="104" width="250" height="7"/><rect class="tight" x="438" y="89" width="254" height="37" rx="2"/><text class="nm" x="565" y="200">After: the same line, padded</text><text class="bd" x="565" y="220">room above and below to learn from</text></svg>
