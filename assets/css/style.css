@@ -216,3 +216,5 @@ pre code { font-size: 14.5px; }
 .cat-list time { color: var(--muted); font-size: 14px; white-space: nowrap; }
 .cat-empty { color: var(--muted); font-size: 15px; font-style: italic; margin: 0 0 16px; }
 @media (max-width: 600px) { .cat-list li { flex-direction: column; gap: 2px; } }
+.cat-num { color: var(--muted); font-weight: 600; margin-right: 4px; }
+.cat-idx { color: var(--accent); margin-right: 4px; }

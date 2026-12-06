@@ -12,14 +12,14 @@ permalink: /categories/
 {% assign posts = site.categories[c.slug] %}
 <section class="cat-section" id="{{ c.slug }}">
   <div class="cat-head">
-    <h2>{{ c.name }} <span class="cat-ko">{{ c.ko }}</span></h2>
+    <h2><span class="cat-idx">{{ forloop.index }}</span> {{ c.name }} <span class="cat-ko">{{ c.ko }}</span></h2>
     <span class="cat-count">{{ posts | size }} {% if posts.size == 1 %}post{% else %}posts{% endif %}</span>
   </div>
   <p class="cat-desc">{{ c.description }}</p>
   {% if posts and posts.size > 0 %}
   <ul class="cat-list">
-    {% for post in posts %}
-    <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time></li>
+    {% for post in posts reversed %}
+    <li><a href="{{ post.url | relative_url }}"><span class="cat-num">{{ forloop.index }}.</span> {{ post.title }}</a><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time></li>
     {% endfor %}
   </ul>
   {% else %}
