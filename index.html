@@ -9,10 +9,12 @@ layout: default
 
 <section class="post-list">
   <h2 class="section-label">Posts</h2>
+  {% include category-chips.html %}
   {% for post in site.posts %}
   <a class="post-card" href="{{ post.url | relative_url }}">
     <div class="post-card-meta">
       <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
+      {% include category-badge.html slug=post.category plain=true %}
       {% if post.series %}<span class="badge">{{ post.series }} · Part {{ post.series_part }}</span>{% endif %}
     </div>
     <h3>{{ post.title }}</h3>

@@ -5,6 +5,7 @@ description: "Five of us, one month, a 10,000-won RC car and a Jetson Xavier NX.
 tags: [retrospective, jetson, ros2, tensorrt]
 series: ROS ROYCE Retrospective
 series_part: 1
+category: projects
 ---
 
 ## Why I am writing this

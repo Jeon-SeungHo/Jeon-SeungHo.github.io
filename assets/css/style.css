@@ -192,3 +192,27 @@ pre code { font-size: 14.5px; }
 .post-content details.note .note-ko { color: var(--muted); font-size: 15px; }
 .post-content details.note .note-ko:first-of-type { padding-top: 12px; border-top: 1px dashed var(--line); }
 .hide-ko .post-content details.note .note-ko { display: none; }
+
+/* Categories */
+.cat-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 8px; }
+.chip { display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--muted); font-size: 14px; font-weight: 550; }
+.chip span { font-size: 12px; color: var(--muted); opacity: .8; }
+.chip:hover { text-decoration: none; color: var(--text); border-color: var(--muted); }
+.chip.active { background: var(--text); border-color: var(--text); color: var(--bg); }
+.chip.active span { color: var(--bg); }
+.badge-cat { background: transparent; border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line)); }
+.badge-cat:hover { text-decoration: none; background: var(--accent-soft); }
+.post-badges { display: flex; flex-wrap: wrap; gap: 8px; }
+.hero-small { padding: 56px 0 16px; }
+.cat-section { padding: 28px 0 8px; border-top: 1px solid var(--line); scroll-margin-top: 80px; }
+.cat-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.cat-head h2 { margin: 0; font-size: 24px; letter-spacing: -0.015em; }
+.cat-ko { font-size: 15px; font-weight: 500; color: var(--muted); margin-left: 6px; }
+.cat-count { font-size: 14px; color: var(--muted); white-space: nowrap; }
+.cat-desc { margin: 6px 0 14px; color: var(--muted); font-size: 16px; }
+.cat-list { list-style: none; padding: 0; margin: 0 0 16px; }
+.cat-list li { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-bottom: 1px dashed var(--line); font-size: 17px; }
+.cat-list li:last-child { border-bottom: 0; }
+.cat-list time { color: var(--muted); font-size: 14px; white-space: nowrap; }
+.cat-empty { color: var(--muted); font-size: 15px; font-style: italic; margin: 0 0 16px; }
+@media (max-width: 600px) { .cat-list li { flex-direction: column; gap: 2px; } }

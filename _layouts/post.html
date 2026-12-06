@@ -4,7 +4,7 @@ layout: default
 <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
 <article class="post">
   <header class="post-header">
-    {% if page.series %}<p class="badge">{{ page.series }} · Part {{ page.series_part }}</p>{% endif %}
+    <div class="post-badges">{% include category-badge.html slug=page.category %}{% if page.series %}<span class="badge">{{ page.series }} · Part {{ page.series_part }}</span>{% endif %}</div>
     <h1 class="post-title">{{ page.title }}</h1>
     {% assign words = content | strip_html | number_of_words %}
     <div class="post-meta">

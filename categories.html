@@ -1,0 +1,29 @@
+---
+layout: default
+title: Categories
+permalink: /categories/
+---
+<section class="hero hero-small">
+  <h1>Categories</h1>
+  <p class="hero-sub">Every post sits in one shelf. Pick one.</p>
+</section>
+
+{% for c in site.data.categories %}
+{% assign posts = site.categories[c.slug] %}
+<section class="cat-section" id="{{ c.slug }}">
+  <div class="cat-head">
+    <h2>{{ c.name }} <span class="cat-ko">{{ c.ko }}</span></h2>
+    <span class="cat-count">{{ posts | size }} {% if posts.size == 1 %}post{% else %}posts{% endif %}</span>
+  </div>
+  <p class="cat-desc">{{ c.description }}</p>
+  {% if posts and posts.size > 0 %}
+  <ul class="cat-list">
+    {% for post in posts %}
+    <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time></li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p class="cat-empty">Nothing here yet. Soon.</p>
+  {% endif %}
+</section>
+{% endfor %}

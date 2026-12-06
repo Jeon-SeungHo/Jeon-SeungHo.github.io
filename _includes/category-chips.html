@@ -1,0 +1,7 @@
+<nav class="cat-chips" aria-label="Categories">
+  <a class="chip active" href="{{ '/' | relative_url }}">All <span>{{ site.posts | size }}</span></a>
+  {% for c in site.data.categories %}
+  {% assign n = site.categories[c.slug] | size %}
+  {% if n > 0 %}<a class="chip" href="{{ '/categories/' | relative_url }}#{{ c.slug }}">{{ c.name }} <span>{{ n }}</span></a>{% endif %}
+  {% endfor %}
+</nav>

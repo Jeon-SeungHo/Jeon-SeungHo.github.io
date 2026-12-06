@@ -1,0 +1,2 @@
+{% assign cat = site.data.categories | where: "slug", include.slug | first %}
+{% if cat %}{% if include.plain %}<span class="badge badge-cat">{{ cat.name }}</span>{% else %}<a class="badge badge-cat" href="{{ '/categories/' | relative_url }}#{{ cat.slug }}">{{ cat.name }}</a>{% endif %}{% endif %}
