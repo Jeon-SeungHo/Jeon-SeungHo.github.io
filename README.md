@@ -8,7 +8,7 @@ Seungho Jeon의 블로그입니다. : https://jeon-seungho.github.io
 
 SeungHo's Blog : https://jeon-seungho.github.io
 
-안녕하세요 그저 목표를 세우고 계획하기를 좋아하는 완성함에서 나온 짜릿함에 중독 된
+안녕하세요 그저 목표를 세우고 계획하기를 좋아하는
 
 전승호라고 합니다. 
 
